@@ -1,0 +1,82 @@
+
+body{
+    background:#f8f9fa;
+}
+
+.navbar{
+    background:#198754;
+}
+
+.navbar a{
+    color:white !important;
+}
+
+.navbar a:hover{
+    color:#d4edda !important;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.collage img{
+    height:250px;
+    object-fit:cover;
+    width:100%;
+    border-radius:10px;
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+footer{
+    background:#198754;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Product Page */
+
+.product-img{
+    height:350px;
+    width:100%;
+    object-fit:cover;
+}
+
+.video-size{
+    width:700px;
+    max-width:100%;
+}
+
+.list-group-item{
+    font-size:16px;
+}
+
+/* About Page */
+
+.team-img{
+    height:300px;
+    width:100%;
+    object-fit:cover;
+}
+
+/* Contact Page */
+
+.chat-box{
+
+    height:180px;
+    overflow:auto;
+    border:1px solid #ccc;
+    padding:15px;
+    background:#f8f9fa;
+
+}
+
+#datetime{
+    margin-top:10px;
+    font-size:15px;
+}
